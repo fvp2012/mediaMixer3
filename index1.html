@@ -27,7 +27,7 @@
     }
     .credit {
       font-size: 0.9rem;
-      color: #e262ff;
+      color: #070707;
     }
   </style>
 </head>
@@ -42,27 +42,25 @@
     <!-- VIDEO SECTION -->
     <section>
       <h2>1. Compressed Phone Video</h2>
-      <p>Replace the placeholder below with your HandBrake-compressed MP4 file.</p>
 
-      <!-- TODO 1: Add a <video> element with width="640", controls, and preload="metadata" -->
-      <!-- Inside <video>, add a <source> tag pointing to "video/my-video.mp4" with type="video/mp4" -->
-      <!-- TODO 2: Inside <video> (after <source>), add fallback text like: "Your browser does not support HTML5 video." -->
-
-
+      <video width="640" controls preload="metadata">
+        <source src="birthday.mp4" type="video/mp4">
+        Your browser does not support HTML5 video.
+      </video>
     </section>
 
     <!-- AUDIO SECTION -->
     <section>
       <h2>2. Freesound Audio Clip</h2>
-      <p>Embed the sound file you downloaded from Freesound.org and credit the creator.</p>
 
-      <!-- TODO 3: Add an <audio> element with controls and preload="metadata" -->
-      <!-- Inside <audio>, add a <source> tag pointing to "audio/my-audio.mp3" with type="audio/mpeg" (or type="audio/wav" if using a .wav file) -->
+      <audio controls preload="metadata">
+        <source src="cat-fox.wav" type="audio/wav">
+        Your browser does not support the audio element.
+      </audio>
 
-
-      <!-- TODO 4: Update the attribution below with the sound title, Freesound username, and license -->
+      <!-- Replace the placeholders with the details from the Freesound page. -->
       <p class="credit">
-        Sound: "[Sound Title]" by [Creator Username] via Freesound.org (License: [e.g., CC BY 4.0 / CC0])
+        Sound: "[Sound Title]" by [Creator Username] via Freesound.org (License: [License])
       </p>
     </section>
   </main>
